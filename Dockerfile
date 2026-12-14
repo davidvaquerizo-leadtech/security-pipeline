@@ -3,7 +3,7 @@
 # Base pinned by multi-arch index digest (python:3.12-slim-bookworm).
 # checkov:skip=CKV_DOCKER_2: CLI image run once per CI job; no long-lived service to health-check
 # checkov:skip=CKV_DOCKER_3: root is required to write reports into the CI-mounted checkout (see below)
-FROM python:3.12-slim-bookworm@sha256:392307d22300de8b5986851a12d9176dfc0fc073e65bf6523ebd7dcbeb23564e
+FROM python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
 
 ARG LEAA_VERSION=dev
 
